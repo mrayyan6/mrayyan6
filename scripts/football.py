@@ -18,7 +18,7 @@ SKY = 78  # room above the grid for the bounce
 COLORS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
 R = 7  # ball radius
 LAND_EVERY = 3  # the ball lands every N columns
-DUR = 26  # seconds for one pass
+DUR = 13  # seconds for one pass
 
 
 def fetch():
