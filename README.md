@@ -1,11 +1,11 @@
-<h1 align="center">Hi, I'm Muhammad Rayyan Masroor &#128075;</h1>
+<h1>Hi, I'm Muhammad Rayyan Masroor &#128075;</h1>
 
-<p align="center">
+<p>
   CS undergraduate at FAST NUCES, Islamabad (graduating 2027).<br>
   I build full-stack apps, machine learning projects and AI automation, and I ship them live.
 </p>
 
-<p align="center">
+<p>
   <a href="https://rayyan-masroor-portfolio.vercel.app">Portfolio</a> &middot;
   <a href="mailto:rayyanmasroor8@gmail.com">Email</a> &middot;
   <a href="https://rayyan-masroor-portfolio.vercel.app/Muhammad_Rayyan_Resume.pdf">Resume</a> &middot;
