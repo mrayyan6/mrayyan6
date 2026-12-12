@@ -12,6 +12,13 @@
   <a href="https://github.com/mrayyan6?tab=repositories">Repositories</a>
 </p>
 
+## &#128075; About me
+
+- &#128301; **Working on:** MVPs with LLM and API integrations as a Junior Full Stack Developer at K2 Studio
+- &#9917; **Side projects:** football analytics, three live ML apps that predict results, value players and find lookalikes
+- &#127793; **Exploring:** guardrails for LLM agents, on-device AI, multi-agent and automation systems
+- &#127942; **Also:** Codeforces 1300+, 170+ LeetCode problems, ICPC Speed Programming participant, former TA for OOP and Data Structures
+
 ## &#128736; Tech stack
 
 **Languages**<br>
@@ -25,13 +32,6 @@
 
 **Automation and tools**<br>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-
-## &#128075; About me
-
-- &#128301; **Working on:** MVPs with LLM and API integrations as a Junior Full Stack Developer at K2 Studio
-- &#9917; **Side projects:** football analytics, three live ML apps that predict results, value players and find lookalikes
-- &#127793; **Exploring:** guardrails for LLM agents, on-device AI, multi-agent and automation systems
-- &#127942; **Also:** Codeforces 1300+, 170+ LeetCode problems, ICPC Speed Programming participant, former TA for OOP and Data Structures
 
 <p align="center">
   <img src="assets/football.svg" alt="A football bouncing across my GitHub contribution graph" width="100%">
