@@ -2,7 +2,7 @@ name: Football contribution graph
 
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "47 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
