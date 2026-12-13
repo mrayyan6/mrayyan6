@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="156" viewBox="0 0 800 156" role="img" aria-label="Form guide for mrayyan6"><rect width="800" height="156" rx="12" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168" viewBox="0 0 800 168" role="img" aria-label="Form guide for mrayyan6"><rect width="800" height="168" rx="12" fill="#0d1117"/>
 <text x="28" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="start" letter-spacing="2">FORM GUIDE</text>
 <text x="772" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end" >last 10 weeks, oldest to newest</text>
 <circle cx="65.2" cy="80" r="22" fill="#26a641"><title>Week of Oct 4: 4 active days, 5 contributions</title></circle>
@@ -31,7 +31,5 @@
 <circle cx="734.8" cy="80" r="22" fill="#26a641" stroke="#ffffff" stroke-width="2"><title>Week of Dec 6: 6 active days, 26 contributions</title></circle>
 <text x="734.8" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" >W</text>
 <text x="734.8" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="middle" >Dec 6</text>
-<text x="28" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start" >W: 4+ active days</text>
-<text x="190" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start" >D: 1 to 3 active days</text>
-<text x="370" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start" >L: a quiet week</text>
+<text x="400.0" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="middle" xml:space="preserve">W: 4+ active days   |   D: 1 to 3 active days   |   L: a quiet week</text>
 </svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296" role="img" aria-label="Top scorers for mrayyan6"><rect width="800" height="296" rx="12" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-label="Top scorers for mrayyan6"><rect width="800" height="280" rx="12" fill="#0d1117"/>
 <text x="28" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="start" letter-spacing="2">TOP SCORERS</text>
-<text x="772" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end" >commits per repo, last 90 days</text>
+<text x="772" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end" >commits per repo, last year</text>
 <line x1="28" y1="52" x2="772" y2="52" stroke="#30363d"/>
 <text x="28" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >1</text>
 <text x="52" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >gigbid</text>
@@ -23,20 +23,19 @@
 <text x="28" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >4</text>
 <text x="52" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >Rayyan-Masroor-Portfolio</text>
 <rect x="250" y="174" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="174" width="119.1" height="16" rx="8" fill="#26a641"/>
-<circle cx="361.1" cy="182" r="6" fill="#f5f5f5" stroke="#111"/>
-<text x="772" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >23 goals</text>
+<rect x="250" y="174" width="176.0" height="16" rx="8" fill="#26a641"/>
+<circle cx="418.0" cy="182" r="6" fill="#f5f5f5" stroke="#111"/>
+<text x="772" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >34 goals</text>
 <text x="28" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >5</text>
-<text x="52" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >player-similarity-scout</text>
+<text x="52" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >lumberwiz-2.0</text>
 <rect x="250" y="208" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="208" width="103.5" height="16" rx="8" fill="#26a641"/>
-<circle cx="345.5" cy="216" r="6" fill="#f5f5f5" stroke="#111"/>
-<text x="772" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >20 goals</text>
+<rect x="250" y="208" width="155.3" height="16" rx="8" fill="#26a641"/>
+<circle cx="397.3" cy="216" r="6" fill="#f5f5f5" stroke="#111"/>
+<text x="772" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >30 goals</text>
 <text x="28" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >6</text>
-<text x="52" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >transfer-value-predictor</text>
+<text x="52" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >player-similarity-scout</text>
 <rect x="250" y="242" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="242" width="88.0" height="16" rx="8" fill="#26a641"/>
-<circle cx="330.0" cy="250" r="6" fill="#f5f5f5" stroke="#111"/>
-<text x="772" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >17 goals</text>
-<text x="28" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start" >Public repos only. A repo drops off once it goes quiet for 90 days.</text>
+<rect x="250" y="242" width="103.5" height="16" rx="8" fill="#26a641"/>
+<circle cx="345.5" cy="250" r="6" fill="#f5f5f5" stroke="#111"/>
+<text x="772" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >20 goals</text>
 </svg>

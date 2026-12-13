@@ -2,7 +2,7 @@
 
   assets/season.svg   league table: goals, unbeaten run, club record, ...
   assets/form.svg     form guide: W / D / L pills for the last 10 weeks
-  assets/scorers.svg  top scorers: repos ranked by commits in the last 90 days
+  assets/scorers.svg  top scorers: repos ranked by commits in the last year
 
 Everything comes from public GitHub data (the contribution calendar and the REST API),
 so no third party widget service is involved. Each card is written independently: if one
@@ -46,6 +46,10 @@ def esc(s):
 
 def fmt_day(d):
     return f"{d.strftime('%b')} {d.day}"
+
+
+def fmt_full(d):
+    return f"{fmt_day(d)}, {d.year}"
 
 
 def svg_open(height, label):
@@ -122,10 +126,10 @@ def card_season(days):
     cur, cur_r, best, best_r = streaks(days)
     peak_day = max(days, key=lambda d: days[d])
     per_game = total / active if active else 0
-    span = f"{fmt_day(min(days))} to {fmt_day(max(days))}"
+    span = f"{fmt_full(min(days))} to {fmt_full(max(days))}"
 
     def rng(r):
-        return f"{fmt_day(r[0])} to {fmt_day(r[1])}" if r else "kick off today"
+        return f"{fmt_full(r[0])} to {fmt_full(r[1])}" if r else "kick off today"
 
     rows = [
         ("Goals", "contributions in the last 12 months", f"{total:,}"),
@@ -133,7 +137,7 @@ def card_season(days):
         ("Club record", f"longest streak, {rng(best_r)}", f"{best} days"),
         ("Matches played", "days with at least one contribution", f"{active}"),
         ("Goals per game", "average on an active day", f"{per_game:.1f}"),
-        ("Best performance", f"most in one day, {fmt_day(peak_day)}", f"{days[peak_day]}"),
+        ("Best performance", f"most in one day, {fmt_full(peak_day)}", f"{days[peak_day]}"),
     ]
     top, row_h = 62, 40
     height = top + row_h * len(rows) + 34
@@ -172,7 +176,7 @@ def card_form(days):
         res = "W" if active >= 4 else "D" if active >= 1 else "L"
         results.append((ws, res, active, goals))
 
-    height = 156
+    height = 168
     o = [svg_open(height, f"Form guide for {USER}")]
     o.append(text(28, 34, "FORM GUIDE", 15, FG, "700", extra='letter-spacing="2"'))
     o.append(text(W - 28, 34, "last 10 weeks, oldest to newest", 12, MUTED, anchor="end"))
@@ -185,13 +189,13 @@ def card_form(days):
                  f'<title>Week of {fmt_day(ws)}: {active} active days, {goals} contributions</title></circle>')
         o.append(text(f"{cx:.1f}", 86, res, 17, "#ffffff", "700", "middle"))
         o.append(text(f"{cx:.1f}", 124, fmt_day(ws), 11, MUTED, anchor="middle"))
-    for x, s in ((28, "W: 4+ active days"), (190, "D: 1 to 3 active days"), (370, "L: a quiet week")):
-        o.append(text(x, height - 10, s, 11, MUTED))
+    o.append(text(W / 2, height - 10, "W: 4+ active days   |   D: 1 to 3 active days   |   L: a quiet week",
+                  11, MUTED, anchor="middle", extra='xml:space="preserve"'))
     write("form.svg", o)
 
 
 def card_scorers():
-    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=90)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%SZ")
     repos = json.loads(get(f"https://api.github.com/users/{USER}/repos?per_page=100&sort=pushed&type=owner"))
     tally = []
     for r in repos:
@@ -199,10 +203,17 @@ def card_scorers():
             continue
         if (r.get("pushed_at") or "") < since:
             continue
-        commits = json.loads(get(
-            f"https://api.github.com/repos/{USER}/{r['name']}/commits?author={USER}&since={since}&per_page=100"))
-        if commits:
-            tally.append((r["name"], len(commits)))
+        count, page = 0, 1
+        while True:
+            batch = json.loads(get(
+                f"https://api.github.com/repos/{USER}/{r['name']}/commits"
+                f"?author={USER}&since={since}&per_page=100&page={page}"))
+            count += len(batch)
+            if len(batch) < 100:
+                break
+            page += 1
+        if count:
+            tally.append((r["name"], count))
     if not tally:
         raise RuntimeError("no recent commits found")
     tally.sort(key=lambda t: -t[1])
@@ -210,10 +221,10 @@ def card_scorers():
     mx = tally[0][1]
 
     top, row_h = 62, 34
-    height = top + row_h * len(tally) + 30
+    height = top + row_h * len(tally) + 14
     o = [svg_open(height, f"Top scorers for {USER}")]
     o.append(text(28, 34, "TOP SCORERS", 15, FG, "700", extra='letter-spacing="2"'))
-    o.append(text(W - 28, 34, "commits per repo, last 90 days", 12, MUTED, anchor="end"))
+    o.append(text(W - 28, 34, "commits per repo, last year", 12, MUTED, anchor="end"))
     o.append(f'<line x1="28" y1="{top - 10}" x2="{W - 28}" y2="{top - 10}" stroke="{LINE}"/>')
     bar_x, bar_w = 250, W - 250 - 110
     for i, (name, n) in enumerate(tally):
@@ -225,8 +236,7 @@ def card_scorers():
         o.append(f'<rect x="{bar_x}" y="{mid - 8}" width="{bar_w}" height="16" rx="8" fill="{PANEL}"/>')
         o.append(f'<rect x="{bar_x}" y="{mid - 8}" width="{w:.1f}" height="16" rx="8" fill="{GREEN}"/>')
         o.append(f'<circle cx="{bar_x + w - 8:.1f}" cy="{mid}" r="6" fill="#f5f5f5" stroke="#111"/>')
-        o.append(text(W - 28, mid + 4, f"{n}{'+' if n >= 100 else ''} goals", 13, FG, "600", "end"))
-    o.append(text(28, height - 10, "Public repos only. A repo drops off once it goes quiet for 90 days.", 11, MUTED))
+        o.append(text(W - 28, mid + 4, f"{n:,} goals", 13, FG, "600", "end"))
     write("scorers.svg", o)
 
 
