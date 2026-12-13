@@ -39,6 +39,20 @@
 
 <p align="center"><sub>That ball is bouncing across my real contribution graph, redrawn every day.</sub></p>
 
+## &#127942; Season stats
+
+<p align="center">
+  <img src="assets/season.svg" alt="Season table: contributions, current streak, longest streak and more" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/form.svg" alt="Form guide: win, draw or loss for each of the last 10 weeks" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/scorers.svg" alt="Top scorers: my repos ranked by commits in the last 90 days" width="100%">
+</p>
+
 ## &#11088; Featured projects
 
 | Project | What it does | Stack |
