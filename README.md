@@ -1,37 +1,41 @@
-<h1>Hi, I'm Muhammad Rayyan Masroor &#128075;</h1>
+<h1 align="center">Hi, I'm Muhammad Rayyan Masroor &#128075;</h1>
 
-<p>
+<p align="center">
   CS undergraduate at FAST NUCES, Islamabad (graduating 2027).<br>
   I build full-stack apps, machine learning projects and AI automation, and I ship them live.
 </p>
 
-<p>
+<p align="center">
   <a href="https://rayyanmasroor.com">Portfolio</a> &middot;
   <a href="mailto:rayyanmasroor8@gmail.com">Email</a> &middot;
   <a href="https://rayyanmasroor.com/Muhammad_Rayyan_Resume.pdf">Resume</a> &middot;
   <a href="https://github.com/mrayyan6?tab=repositories">Repositories</a>
 </p>
 
-## &#128075; About me
+<h2 align="center">&#128075; About me</h2>
 
-- &#128301; **Working on:** MVPs with LLM and API integrations as a Junior Full Stack Developer at K2 Studio
-- &#9917; **Side projects:** football analytics, three live ML apps that predict results, value players and find lookalikes
-- &#127793; **Exploring:** guardrails for LLM agents, on-device AI, multi-agent and automation systems
-- &#127942; **Also:** Codeforces 1300+, 170+ LeetCode problems, ICPC Speed Programming participant, former TA for OOP and Data Structures
+<p align="center">
+  &#128301; <b>Working on:</b> MVPs with LLM and API integrations as a Junior Full Stack Developer at K2 Studio<br>
+  &#9917; <b>Side projects:</b> football analytics, three live ML apps that predict results, value players and find lookalikes<br>
+  &#127793; <b>Exploring:</b> guardrails for LLM agents, on-device AI, multi-agent and automation systems<br>
+  &#127942; <b>Also:</b> Codeforces 1300+, 170+ LeetCode problems, ICPC Speed Programming participant, former TA for OOP and Data Structures
+</p>
 
-## &#128736; Tech stack
+<h2 align="center">&#128736; Tech stack</h2>
 
-**Languages**<br>
+<p align="center">
+<b>Languages</b><br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML%2FCSS">
-
-**Web and backend**<br>
+<br>
+<b>Web and backend</b><br>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer%20Motion">
-
-**ML, data and AI**<br>
+<br>
+<b>ML, data and AI</b><br>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit--learn"> <img src="https://img.shields.io/badge/XGBoost-189AB4?style=flat-square&logo=xgboost&logoColor=white" alt="XGBoost"> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Transformers.js-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers.js"> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini%20API">
-
-**Automation and tools**<br>
+<br>
+<b>Automation and tools</b><br>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white" alt="Zapier"> <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white" alt="Make"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
+</p>
 
 <p align="center">
   <img src="assets/football.svg" alt="A football bouncing across my GitHub contribution graph" width="100%">
