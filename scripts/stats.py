@@ -9,7 +9,8 @@ so no third party widget service is involved. Each card is written independently
 source fails, that card keeps its previous file.
 
 Usage: python scripts/stats.py [output_dir]
-Set GITHUB_TOKEN to raise the API rate limit (the Action does this automatically).
+Set STATS_TOKEN (a token that can read your own repos) to include private repos by name.
+Without it the script falls back to GITHUB_TOKEN or no token, and sees public repos only.
 """
 import datetime as dt
 import html
@@ -21,7 +22,7 @@ import urllib.request
 
 USER = "mrayyan6"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "assets"
-TOKEN = os.environ.get("GITHUB_TOKEN")
+TOKEN = os.environ.get("STATS_TOKEN") or os.environ.get("GITHUB_TOKEN")
 
 W = 800
 BG, PANEL, LINE = "#0d1117", "#161b22", "#30363d"
@@ -140,7 +141,7 @@ def card_season(days):
         ("Best performance", f"most in one day, {fmt_full(peak_day)}", f"{days[peak_day]}"),
     ]
     top, row_h = 62, 40
-    height = top + row_h * len(rows) + 34
+    height = top + row_h * len(rows) + 14
     o = [svg_open(height, f"Season table for {USER}")]
     o.append(text(28, 34, "SEASON TABLE", 15, FG, "700", extra='letter-spacing="2"'))
     o.append(text(W - 28, 34, f"@{USER}  |  {span}", 12, MUTED, anchor="end"))
@@ -156,7 +157,6 @@ def card_season(days):
         o.append(text(70, mid, name, 15, FG, "600"))
         o.append(text(230, mid, sub, 12, MUTED))
         o.append(text(W - 36, mid, val, 17, FG, "700", "end"))
-    o.append(text(28, height - 12, "Green bar: title race. Data: public GitHub contribution calendar.", 11, MUTED))
     write("season.svg", o)
 
 
@@ -196,23 +196,36 @@ def card_form(days):
 
 def card_scorers():
     since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    repos = json.loads(get(f"https://api.github.com/users/{USER}/repos?per_page=100&sort=pushed&type=owner"))
-    tally = []
+    repos, page = [], 1
+    while True:
+        # /user/repos includes private repos when the token allows it; /users/... is public only
+        base = ("https://api.github.com/user/repos?affiliation=owner&visibility=all"
+                if os.environ.get("STATS_TOKEN") else f"https://api.github.com/users/{USER}/repos?type=owner")
+        batch = json.loads(get(f"{base}&per_page=100&sort=pushed&page={page}"))
+        repos += [r for r in batch if r["owner"]["login"].lower() == USER.lower()]
+        if len(batch) < 100:
+            break
+        page += 1
+    tally, seen_heads = [], set()
+    repos.sort(key=lambda r: r["private"])  # public copies first, so a private mirror is the one dropped
     for r in repos:
         if r.get("fork") or r["name"] == USER:
             continue
         if (r.get("pushed_at") or "") < since:
             continue
-        count, page = 0, 1
+        count, page, head = 0, 1, None
         while True:
             batch = json.loads(get(
                 f"https://api.github.com/repos/{USER}/{r['name']}/commits"
                 f"?author={USER}&since={since}&per_page=100&page={page}"))
             count += len(batch)
+            if head is None and batch:
+                head = batch[0]["sha"]
             if len(batch) < 100:
                 break
             page += 1
-        if count:
+        if count and head not in seen_heads:  # identical latest commit means a mirror of another repo
+            seen_heads.add(head)
             tally.append((r["name"], count))
     if not tally:
         raise RuntimeError("no recent commits found")

@@ -23,6 +23,7 @@ jobs:
       - name: Render cards
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: python scripts/stats.py assets
       - name: Commit if changed
         run: |
