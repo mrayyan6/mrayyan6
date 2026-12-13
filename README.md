@@ -6,9 +6,9 @@
 </p>
 
 <p>
-  <a href="https://rayyan-masroor-portfolio.vercel.app">Portfolio</a> &middot;
+  <a href="https://rayyanmasroor.com">Portfolio</a> &middot;
   <a href="mailto:rayyanmasroor8@gmail.com">Email</a> &middot;
-  <a href="https://rayyan-masroor-portfolio.vercel.app/Muhammad_Rayyan_Resume.pdf">Resume</a> &middot;
+  <a href="https://rayyanmasroor.com/Muhammad_Rayyan_Resume.pdf">Resume</a> &middot;
   <a href="https://github.com/mrayyan6?tab=repositories">Repositories</a>
 </p>
 
@@ -62,4 +62,4 @@
 | [Player Similarity Scout](https://github.com/mrayyan6/player-similarity-scout) ([live](https://player-similarity-scout.vercel.app)) | Finds players who play alike with per 90 stats, cosine similarity and K-Means archetypes across 800+ players. | Python, JavaScript, PCA |
 | [ChangeGate](https://github.com/mrayyan6/ChangeGate) | Agentic AI research project: deterministic policy-as-code guardrails for LLM agents that change infrastructure. | Python, Open Policy Agent, Terraform |
 | [ru-translator](https://github.com/mrayyan6/ru-translator) | Offline English and Russian voice translator that works in airplane mode. Whisper runs on the phone. | React, TypeScript, ONNX, PWA |
-| [This portfolio](https://github.com/mrayyan6/Rayyan-Masroor-Portfolio) ([live](https://rayyan-masroor-portfolio.vercel.app)) | My portfolio site with projects, a toolbox and a live GitHub contribution graph rendered on the server. | Next.js, Tailwind, Framer Motion |
+| [This portfolio](https://github.com/mrayyan6/Rayyan-Masroor-Portfolio) ([live](https://rayyanmasroor.com)) | My portfolio site with projects, a toolbox and a live GitHub contribution graph rendered on the server. | Next.js, Tailwind, Framer Motion |
