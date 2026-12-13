@@ -23,9 +23,9 @@
 <text x="28" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >4</text>
 <text x="52" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >Rayyan-Masroor-Portfolio</text>
 <rect x="250" y="174" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="174" width="108.7" height="16" rx="8" fill="#26a641"/>
-<circle cx="350.7" cy="182" r="6" fill="#f5f5f5" stroke="#111"/>
-<text x="772" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >21 goals</text>
+<rect x="250" y="174" width="119.1" height="16" rx="8" fill="#26a641"/>
+<circle cx="361.1" cy="182" r="6" fill="#f5f5f5" stroke="#111"/>
+<text x="772" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >23 goals</text>
 <text x="28" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >5</text>
 <text x="52" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >player-similarity-scout</text>
 <rect x="250" y="208" width="440" height="16" rx="8" fill="#161b22"/>
