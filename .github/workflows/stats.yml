@@ -2,7 +2,7 @@ name: Season stats cards
 
 on:
   schedule:
-    - cron: "23 */6 * * *"
+    - cron: "47 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
