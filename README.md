@@ -40,11 +40,7 @@
 <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
 </p>
 
-<h2 align="center">&#9917; Contribution graph</h2>
-
-<p align="center">
-  My last year on GitHub, public and private work included. Each square is a day, and the ball bounces across the busiest stretches.
-</p>
+## &#128200; Contribution graph
 
 <p align="center">
   <img src="assets/football.svg" alt="A football bouncing across my GitHub contribution graph" width="100%">

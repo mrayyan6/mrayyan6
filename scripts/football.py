@@ -14,7 +14,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else "assets/football.svg"
 CELL, GAP = 11, 3
 STEP = CELL + GAP
 PAD = 22
-SKY = 78  # room above the grid for the bounce
+TOP = 4  # margin above the highest point of the bounce
 COLORS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
 R = 7  # ball radius
 LAND_EVERY = 3  # the ball lands every N columns
@@ -57,6 +57,24 @@ def build_columns(days):
     return cols
 
 
+def bounce_height(i):
+    return 12 + 6 * ((i * 7) % 3)
+
+
+def top_rows(cols):
+    tops = []
+    for col in cols:
+        t = None
+        for ri, lvl in enumerate(col):
+            if lvl is not None and lvl > 0 and t is None:
+                t = ri
+        if t is None:
+            valid = [i for i, v in enumerate(col) if v is not None]
+            t = valid[-1] if valid else 6
+        tops.append(t)
+    return tops
+
+
 def main():
     days, total = parse(fetch())
     if not days:
@@ -64,7 +82,15 @@ def main():
     cols = build_columns(days)
     n = len(cols)
     width = PAD * 2 + n * STEP - GAP
-    grid_y = PAD + SKY
+    # size the sky to the real bounce so there is no dead space above the ball
+    rel = [t * STEP - R for t in top_rows(cols)]
+    rp = [rel[i] for i in range(0, n, LAND_EVERY)]
+    if (n - 1) % LAND_EVERY:
+        rp.append(rel[n - 1])
+    hi = min(rp)
+    for i in range(len(rp) - 1):
+        hi = min(hi, min(rp[i], rp[i + 1]) - bounce_height(i))
+    grid_y = TOP + int(-hi + R)
     height = grid_y + 7 * STEP - GAP + PAD + 14
 
     out = []
@@ -103,7 +129,7 @@ def main():
         ys.append(py)
         if i < seg:
             nx, ny = pts[i + 1]
-            peak = min(py, ny) - (34 + 14 * ((i * 7) % 3))
+            peak = min(py, ny) - bounce_height(i)
             xs.append((px + nx) / 2)
             ys.append(peak)
     keys = len(xs)
