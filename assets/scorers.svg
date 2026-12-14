@@ -29,13 +29,13 @@
 <text x="28" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >5</text>
 <text x="52" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >Rayyan-Masroor-Portfolio</text>
 <rect x="250" y="208" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="208" width="227.8" height="16" rx="8" fill="#26a641"/>
-<circle cx="469.8" cy="216" r="6" fill="#f5f5f5" stroke="#111"/>
-<text x="772" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >44 goals</text>
+<rect x="250" y="208" width="238.1" height="16" rx="8" fill="#26a641"/>
+<circle cx="480.1" cy="216" r="6" fill="#f5f5f5" stroke="#111"/>
+<text x="772" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >46 goals</text>
 <text x="28" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >6</text>
 <text x="52" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >lumberwiz-2.0</text>
 <rect x="250" y="242" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="242" width="155.3" height="16" rx="8" fill="#26a641"/>
-<circle cx="397.3" cy="250" r="6" fill="#f5f5f5" stroke="#111"/>
-<text x="772" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >30 goals</text>
+<rect x="250" y="242" width="160.5" height="16" rx="8" fill="#26a641"/>
+<circle cx="402.5" cy="250" r="6" fill="#f5f5f5" stroke="#111"/>
+<text x="772" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >31 goals</text>
 </svg>
