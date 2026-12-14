@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="316" viewBox="0 0 800 316" role="img" aria-label="Season table for mrayyan6"><rect width="800" height="316" rx="12" fill="#0d1117"/>
 <text x="28" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="700" text-anchor="start" letter-spacing="2">SEASON TABLE</text>
-<text x="772" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end" >@mrayyan6  |  Dec 14, 2025 to Dec 13, 2026</text>
+<text x="772" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end" >@mrayyan6  |  Dec 14, 2025 to Dec 14, 2026</text>
 <line x1="28" y1="52" x2="772" y2="52" stroke="#30363d"/>
 <rect x="16" y="62" width="768" height="36" rx="6" fill="#161b22"/>
 <rect x="16" y="62" width="4" height="36" rx="2" fill="#26a641"/>
 <text x="40" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >1</text>
 <text x="70" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="600" text-anchor="start" >Goals</text>
 <text x="230" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >contributions in the last 12 months</text>
-<text x="764" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >856</text>
+<text x="764" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >857</text>
 <rect x="16" y="102" width="4" height="36" rx="2" fill="#26a641"/>
 <text x="40" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >2</text>
 <text x="70" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="600" text-anchor="start" >Unbeaten run</text>
@@ -29,7 +29,7 @@
 <text x="40" y="245.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >5</text>
 <text x="70" y="245.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="600" text-anchor="start" >Goals per game</text>
 <text x="230" y="245.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >average on an active day</text>
-<text x="764" y="245.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >7.4</text>
+<text x="764" y="245.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >7.5</text>
 <rect x="16" y="262" width="4" height="36" rx="2" fill="#30363d"/>
 <text x="40" y="285.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >6</text>
 <text x="70" y="285.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="600" text-anchor="start" >Best performance</text>
