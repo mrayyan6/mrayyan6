@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://rayyanmasroor.com">Portfolio</a> &middot;
-  <a href="mailto:rayyanmasroor8@gmail.com">Email</a> &middot;
+  <a href="mailto:contact@rayyanmasroor.com">Email</a> &middot;
   <a href="https://rayyanmasroor.com/Muhammad_Rayyan_Resume.pdf">Resume</a> &middot;
   <a href="https://github.com/mrayyan6?tab=repositories">Repositories</a>
 </p>
