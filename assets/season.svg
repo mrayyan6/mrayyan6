@@ -7,12 +7,12 @@
 <text x="40" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >1</text>
 <text x="70" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="600" text-anchor="start" >Goals</text>
 <text x="230" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >contributions in the last 12 months</text>
-<text x="764" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >962</text>
+<text x="764" y="85.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >963</text>
 <rect x="16" y="102" width="4" height="36" rx="2" fill="#26a641"/>
 <text x="40" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >2</text>
 <text x="70" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="600" text-anchor="start" >Unbeaten run</text>
-<text x="230" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >current streak, Dec 10, 2026 to Dec 21, 2026</text>
-<text x="764" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >12 days</text>
+<text x="230" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >current streak, Dec 10, 2026 to Dec 22, 2026</text>
+<text x="764" y="125.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >13 days</text>
 <rect x="16" y="142" width="768" height="36" rx="6" fill="#161b22"/>
 <rect x="16" y="142" width="4" height="36" rx="2" fill="#26a641"/>
 <text x="40" y="165.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >3</text>
@@ -23,7 +23,7 @@
 <text x="40" y="205.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >4</text>
 <text x="70" y="205.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="600" text-anchor="start" >Matches played</text>
 <text x="230" y="205.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >days with at least one contribution</text>
-<text x="764" y="205.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >123</text>
+<text x="764" y="205.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="end" >124</text>
 <rect x="16" y="222" width="768" height="36" rx="6" fill="#161b22"/>
 <rect x="16" y="222" width="4" height="36" rx="2" fill="#30363d"/>
 <text x="40" y="245.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >5</text>
