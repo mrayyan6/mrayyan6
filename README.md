@@ -15,7 +15,7 @@
 <h2 align="center">&#128075; About me</h2>
 
 <p align="center">
-  &#128301; <b>Working on:</b> MVPs with LLM and API integrations as a Junior Full Stack Developer at K2 Studio<br>
+  &#128301; <b>Working on:</b> MVPs with LLM and API integrations as a Full Stack Developer, Product Builder at K2 Studio<br>
   &#9917; <b>Side projects:</b> football analytics, three live ML apps that predict results, value players and find lookalikes<br>
   &#127793; <b>Exploring:</b> guardrails for LLM agents, on-device AI, multi-agent and automation systems<br>
   &#127942; <b>Also:</b> Codeforces 1300+, 170+ LeetCode problems, ICPC Speed Programming participant, former TA for OOP and Data Structures
