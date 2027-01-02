@@ -7,35 +7,35 @@
 <rect x="250" y="72" width="440" height="16" rx="8" fill="#161b22"/>
 <rect x="250" y="72" width="440.0" height="16" rx="8" fill="#26a641"/>
 <circle cx="682.0" cy="80" r="6" fill="#f5f5f5" stroke="#111"/>
-<text x="772" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >85 goals</text>
+<text x="772" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >86 goals</text>
 <text x="28" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >2</text>
 <text x="52" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >gigbid</text>
 <rect x="250" y="106" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="106" width="440.0" height="16" rx="8" fill="#26a641"/>
-<circle cx="682.0" cy="114" r="6" fill="#f5f5f5" stroke="#111"/>
+<rect x="250" y="106" width="434.9" height="16" rx="8" fill="#26a641"/>
+<circle cx="676.9" cy="114" r="6" fill="#f5f5f5" stroke="#111"/>
 <text x="772" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >85 goals</text>
 <text x="28" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >3</text>
 <text x="52" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >evo-biz</text>
 <rect x="250" y="140" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="140" width="346.8" height="16" rx="8" fill="#26a641"/>
-<circle cx="588.8" cy="148" r="6" fill="#f5f5f5" stroke="#111"/>
+<rect x="250" y="140" width="342.8" height="16" rx="8" fill="#26a641"/>
+<circle cx="584.8" cy="148" r="6" fill="#f5f5f5" stroke="#111"/>
 <text x="772" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >67 goals</text>
 <text x="28" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >4</text>
 <text x="52" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >ChangeGate</text>
 <rect x="250" y="174" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="174" width="315.8" height="16" rx="8" fill="#26a641"/>
-<circle cx="557.8" cy="182" r="6" fill="#f5f5f5" stroke="#111"/>
+<rect x="250" y="174" width="312.1" height="16" rx="8" fill="#26a641"/>
+<circle cx="554.1" cy="182" r="6" fill="#f5f5f5" stroke="#111"/>
 <text x="772" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >61 goals</text>
 <text x="28" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >5</text>
 <text x="52" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >Rayyan-Masroor-Portfolio</text>
 <rect x="250" y="208" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="208" width="274.4" height="16" rx="8" fill="#26a641"/>
-<circle cx="516.4" cy="216" r="6" fill="#f5f5f5" stroke="#111"/>
-<text x="772" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >53 goals</text>
+<rect x="250" y="208" width="276.3" height="16" rx="8" fill="#26a641"/>
+<circle cx="518.3" cy="216" r="6" fill="#f5f5f5" stroke="#111"/>
+<text x="772" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >54 goals</text>
 <text x="28" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start" >6</text>
 <text x="52" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >gymcoach</text>
 <rect x="250" y="242" width="440" height="16" rx="8" fill="#161b22"/>
-<rect x="250" y="242" width="212.2" height="16" rx="8" fill="#26a641"/>
-<circle cx="454.2" cy="250" r="6" fill="#f5f5f5" stroke="#111"/>
+<rect x="250" y="242" width="209.8" height="16" rx="8" fill="#26a641"/>
+<circle cx="451.8" cy="250" r="6" fill="#f5f5f5" stroke="#111"/>
 <text x="772" y="254" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="end" >41 goals</text>
 </svg>
